@@ -1,161 +1,162 @@
 {
-  "generated_at": "2026-12-11T16:04:24Z",
-  "next_update": "2026-12-11T22:04:24Z",
+  "generated_at": "2026-12-11T21:13:59Z",
+  "next_update": "2026-12-12T03:13:59Z",
   "factors": {
     "breadth": {
-      "score": 75,
+      "score": 64,
       "raw": {
-        "pct_above_20ma": 65.3,
-        "pct_above_50ma": 89.8,
+        "pct_above_20ma": 49.0,
+        "pct_above_50ma": 85.7,
         "stocks_sampled": 49
       }
     },
     "fii_proxy": {
-      "score": 40,
+      "score": 46,
       "raw": {
-        "inr_20d_chg_pct": 0.0,
-        "midcap_vs_largecap_20d_chg": -2.02,
-        "inr_component": 50,
-        "risk_on_component": 30
+        "inr_20d_chg_pct": -1.82,
+        "midcap_vs_largecap_20d_chg": -1.72,
+        "inr_component": 59,
+        "risk_on_component": 33
       }
     },
     "macro": {
-      "score": 53,
+      "score": 58,
       "raw": {
-        "inr_vs_1y_range_pct": 50.0,
-        "vix_20d_avg": 15.8,
-        "inr_component": 50,
+        "inr_vs_1y_range_pct": 38.1,
+        "vix_20d_avg": 15.89,
+        "inr_component": 62,
         "vix_component": 55
       }
     }
   },
   "sectors": {
     "Nifty 50": {
-      "score": 94,
-      "change_1d": 0.79,
-      "change_5d": 0.87,
-      "change_20d": 2.46,
-      "rsi": 62.5,
+      "score": 92,
+      "change_1d": -0.94,
+      "change_5d": 0.28,
+      "change_20d": 1.84,
+      "rsi": 59.5,
       "above_20ma": true,
       "above_50ma": true,
-      "price": 25921.8,
-      "ma20": 25677.43,
-      "ma50": 24188.07
+      "price": 25719.45,
+      "ma20": 25646.31,
+      "ma50": 24125.24
     },
     "Bank Nifty": {
-      "score": 96,
-      "change_1d": 1.07,
-      "change_5d": 0.68,
-      "change_20d": 4.93,
-      "rsi": 65.1,
+      "score": 94,
+      "change_1d": -0.66,
+      "change_5d": 0.94,
+      "change_20d": 5.06,
+      "rsi": 62.1,
       "above_20ma": true,
       "above_50ma": true,
-      "price": 64552.9,
-      "ma20": 63437.99,
-      "ma50": 58827.88
+      "price": 63869.55,
+      "ma20": 63286.27,
+      "ma50": 58626.26
     },
     "IT": {
-      "score": 93,
-      "change_1d": -0.88,
-      "change_5d": 3.85,
-      "change_20d": 6.31,
-      "rsi": 60.2,
+      "score": 95,
+      "change_1d": -1.85,
+      "change_5d": 6.81,
+      "change_20d": 6.81,
+      "rsi": 63.0,
       "above_20ma": true,
       "above_50ma": true,
-      "price": 34191.6,
-      "ma20": 32833.5,
-      "ma50": 31603.12
+      "price": 34495.1,
+      "ma20": 32732.1,
+      "ma50": 31481.01
     },
     "Pharma": {
       "score": 100,
-      "change_1d": -0.11,
-      "change_5d": 1.29,
-      "change_20d": 5.4,
-      "rsi": 73.9,
+      "change_1d": -0.44,
+      "change_5d": 1.23,
+      "change_20d": 5.15,
+      "rsi": 74.8,
       "above_20ma": true,
       "above_50ma": true,
-      "price": 30224.45,
-      "ma20": 29262.31,
-      "ma50": 27667.74
+      "price": 30259.0,
+      "ma20": 29184.87,
+      "ma50": 27598.48
     },
     "Auto": {
-      "score": 93,
-      "change_1d": 1.64,
-      "change_5d": 2.67,
-      "change_20d": 1.66,
-      "rsi": 60.5,
+      "score": 89,
+      "change_1d": -0.08,
+      "change_5d": 0.38,
+      "change_20d": -1.01,
+      "rsi": 55.5,
       "above_20ma": true,
       "above_50ma": true,
-      "price": 28700.35,
-      "ma20": 28255.48,
-      "ma50": 26834.51
+      "price": 28235.9,
+      "ma20": 28232.01,
+      "ma50": 26791.0
     },
     "FMCG": {
       "score": 92,
-      "change_1d": 0.24,
-      "change_5d": -0.12,
-      "change_20d": 4.94,
-      "rsi": 59.6,
+      "change_1d": -0.46,
+      "change_5d": 0.48,
+      "change_20d": 3.91,
+      "rsi": 58.7,
       "above_20ma": true,
       "above_50ma": true,
-      "price": 49150.25,
-      "ma20": 48854.41,
-      "ma50": 46331.7
+      "price": 49034.35,
+      "ma20": 48738.82,
+      "ma50": 46253.98
     },
     "Metal": {
-      "score": 6,
-      "change_1d": -0.87,
-      "change_5d": -1.35,
-      "change_20d": -8.85,
-      "rsi": 37.9,
+      "score": 8,
+      "change_1d": -1.62,
+      "change_5d": -0.67,
+      "change_20d": -8.14,
+      "rsi": 40.3,
       "above_20ma": false,
       "above_50ma": false,
-      "price": 11642.25,
-      "ma20": 12007.42,
-      "ma50": 12124.64
+      "price": 11744.85,
+      "ma20": 12063.94,
+      "ma50": 12148.88
     },
     "Realty": {
-      "score": 90,
-      "change_1d": 1.13,
-      "change_5d": -0.87,
-      "change_20d": 1.32,
-      "rsi": 56.6,
-      "above_20ma": true,
+      "score": 48,
+      "change_1d": -0.64,
+      "change_5d": -1.87,
+      "change_20d": 4.7,
+      "rsi": 53.8,
+      "above_20ma": false,
       "above_50ma": true,
-      "price": 946.55,
-      "ma20": 944.38,
-      "ma50": 878.1
+      "price": 936.0,
+      "ma20": 943.76,
+      "ma50": 876.19
     },
     "Energy": {
-      "score": 42,
-      "change_1d": -0.09,
-      "change_5d": -0.88,
-      "change_20d": -1.84,
-      "rsi": 46.2,
+      "score": 43,
+      "change_1d": -0.57,
+      "change_5d": -1.4,
+      "change_20d": -2.17,
+      "rsi": 46.7,
       "above_20ma": false,
       "above_50ma": true,
-      "price": 36702.1,
-      "ma20": 37088.32,
-      "ma50": 36515.65
+      "price": 36734.0,
+      "ma20": 37122.67,
+      "ma50": 36515.47
     },
     "Infra": {
-      "score": 44,
-      "change_1d": 0.68,
-      "change_5d": -0.52,
-      "change_20d": -1.45,
-      "rsi": 49.3,
+      "score": 42,
+      "change_1d": -1.33,
+      "change_5d": -1.63,
+      "change_20d": -2.5,
+      "rsi": 45.8,
       "above_20ma": false,
       "above_50ma": true,
-      "price": 9374.95,
-      "ma20": 9516.81,
-      "ma50": 9118.25
+      "price": 9311.75,
+      "ma20": 9523.72,
+      "ma50": 9106.4
     }
   },
   "market_context": {
-    "nifty_ema20": 25513.95,
-    "nifty_ema50": 24747.83,
-    "nifty_ema200": 24356.49,
-    "nifty_bars": 246,
-    "vix_20d_avg": 15.8
+    "nifty_ema20": 25471.02,
+    "nifty_ema50": 24699.91,
+    "nifty_ema200": 24340.75,
+    "nifty_bars": 245,
+    "vix_20d_avg": 15.89,
+    "inr_current": 92.318
   }
 }
