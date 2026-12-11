@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-10T20:00:15Z",
-  "next_update": "2026-12-11T02:00:15Z",
+  "generated_at": "2026-12-11T00:29:20Z",
+  "next_update": "2026-12-11T06:29:20Z",
   "factors": {
     "breadth": {
       "score": 70,
@@ -11,11 +11,11 @@
       }
     },
     "fii_proxy": {
-      "score": 40,
+      "score": 41,
       "raw": {
-        "inr_20d_chg_pct": -1.11,
+        "inr_20d_chg_pct": -1.46,
         "midcap_vs_largecap_20d_chg": -2.47,
-        "inr_component": 56,
+        "inr_component": 57,
         "risk_on_component": 25
       }
     },
