@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-25T11:43:46Z",
-  "next_update": "2026-12-25T17:43:46Z",
+  "generated_at": "2026-12-25T14:59:21Z",
+  "next_update": "2026-12-25T20:59:21Z",
   "factors": {
     "breadth": {
       "score": 36,
@@ -14,9 +14,9 @@
       "score": 48,
       "raw": {
         "inr_20d_chg_pct": 0.52,
-        "midcap_vs_largecap_20d_chg": -0.16,
+        "midcap_vs_largecap_20d_chg": 0.0,
         "inr_component": 47,
-        "risk_on_component": 48
+        "risk_on_component": 50
       }
     },
     "macro": {
