@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-31T12:37:05Z",
-  "next_update": "2026-12-31T18:37:05Z",
+  "generated_at": "2026-12-31T15:34:31Z",
+  "next_update": "2026-12-31T21:34:31Z",
   "factors": {
     "breadth": {
       "score": 38,
@@ -11,20 +11,20 @@
       }
     },
     "fii_proxy": {
-      "score": 42,
+      "score": 41,
       "raw": {
-        "inr_20d_chg_pct": 1.01,
+        "inr_20d_chg_pct": 1.14,
         "midcap_vs_largecap_20d_chg": -1.18,
-        "inr_component": 45,
+        "inr_component": 44,
         "risk_on_component": 38
       }
     },
     "macro": {
       "score": 65,
       "raw": {
-        "inr_vs_1y_range_pct": 49.4,
+        "inr_vs_1y_range_pct": 51.2,
         "vix_20d_avg": 14.02,
-        "inr_component": 51,
+        "inr_component": 49,
         "vix_component": 75
       }
     }
@@ -157,6 +157,6 @@
     "nifty_ema200": 24516.22,
     "nifty_bars": 246,
     "vix_20d_avg": 14.02,
-    "inr_current": 93.46
+    "inr_current": 93.58
   }
 }
